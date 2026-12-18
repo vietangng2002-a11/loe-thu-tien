@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LÓE! BOOTH – Thu tiền</title>
+</head>
+<body style="margin:0;background:#15131a;color:#fff;font:16px system-ui,sans-serif;display:grid;place-items:center;height:100vh">
+<div id="msg">Đang tải LÓE! BOOTH…</div>
+<script>
+fetch("https://script.google.com/macros/s/AKfycbxijdAPOhOv_KkPX5cLLEc66r_2Kpim_Mv6UomhUDjE7XZeo8DOJLdpiVVBP-PISLoCNg/exec?raw=host", { credentials: "omit" })
+  .then(function (r) { return r.text(); })
+  .then(function (h) { document.open(); document.write(h); document.close(); })
+  .catch(function () { document.getElementById("msg").textContent = "Không tải được app. Kiểm tra mạng rồi tải lại trang."; });
+</script>
+</body>
+</html>
